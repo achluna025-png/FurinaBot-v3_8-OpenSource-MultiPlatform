@@ -1,0 +1,26 @@
+{
+  "name": "furina-fontaine-bot",
+  "version": "3.8.0",
+  "description": "★Furina✦Fontaine✩⋆｡° — Discord bot (Node.js) · Furina AI + giọng Nhật · Dev: @furinahii.de.fontaine1310 · Astral Team",
+  "main": "index.js",
+  "type": "commonjs",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "scripts": {
+    "start": "node index.js",
+    "launch": "node bot.js",
+    "setup": "node tools/bootstrap.js",
+    "backup": "node tools/snapshot.js",
+    "check": "node tools/selfcheck.js",
+    "sync-banners": "node tools/sync-banners.js"
+  },
+  "author": "@furinahii.de.fontaine1310",
+  "contributors": [],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.17.3",
+    "dotenv": "^16.4.5",
+    "ms": "^2.1.3"
+  }
+}
